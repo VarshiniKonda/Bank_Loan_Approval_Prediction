@@ -54,11 +54,6 @@ Best parameters:
 - C: 0.01
 - Class weight: None
 
-The application will open in your browser, usually at:
-
-```text
-http://localhost:8501
-```
 
 ## Application Features
 
